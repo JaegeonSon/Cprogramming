@@ -132,6 +132,7 @@ int main() {
 https://www.swiftorial.com/tutorials/programming_languages/c/preprocessors/conditional_compilation
 
 ### 실행 결과
+<img width="410" height="107" alt="image" src="https://github.com/user-attachments/assets/99c5970d-aec5-4610-97d8-e83564d1a0ac" />
 
 ## 3. 소스코드 설명
 1. #define DEBUG

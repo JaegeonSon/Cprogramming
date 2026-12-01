@@ -13,6 +13,7 @@
 https://c-program-example.com/2011/10/c-program-to-demonstrate-if-else-endif-preprocessors.html
 
 ### 실행 결과
+<img width="351" height="112" alt="image" src="https://github.com/user-attachments/assets/ba62b466-2b09-4478-96f3-47f947ee83d8" />
 
 ## 3. 결론
 

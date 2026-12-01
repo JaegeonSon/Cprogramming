@@ -74,6 +74,7 @@ typedef struct {
 https://www.swiftorial.com/tutorials/programming_languages/c/preprocessors/conditional_compilation
 
 ### 실행 결과
+<img width="432" height="110" alt="image" src="https://github.com/user-attachments/assets/7131a7b5-2df5-4bcb-b041-ae4371a1e82d" />
 
 ## 3. 소스코드 설명
 1. #define VERSION 2
